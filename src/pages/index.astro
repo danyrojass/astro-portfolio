@@ -7,7 +7,7 @@ import Experience from "@components/home/Experience.astro";
 import ProjectsWrapper from "@components/general/ProjectsWrapper.astro";
 import MetaHead from "@components/general/MetaHead.astro";
 
-const featureProjects = info.projects.filter((project) => project.isFeatured).slice(-6);
+const featureProjects = info.projects.filter((project) => project.isFeatured).slice(0, 6);
 ---
 
 <!DOCTYPE html>
