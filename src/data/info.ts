@@ -1,12 +1,12 @@
 export const info = {
-  baseUrl: "https://astro-portfolio-uzair.vercel.app",
+  baseUrl: "https://portfolio-rojas-daniel.vercel.app",
   name: "Daniel Rojas",
   jobDescription: "Full Stack Web Developer",
-  about: `I'm Daniel Rojas, a software engineer based in Ypacaraí, Paraguay, with seven years of experience. 
-  My journey has been a tech-fueled adventure, encompassing everything from Java-based backend work with tools like Spring and Hibernate, 
-  to crafting engaging frontend experiences with AngularJS/Angular.  My career highlights encompass UI/UX design, robust testing, debugging, and database management. 
-  I excel in solo and team projects and thrive on continuous learning, adding Node JS, Express JS, Mongo DB, Python, 
-  Firebase, and React Native to my skills. 
+  about: `I'm Daniel Rojas, a software engineer based in Ypacaraí, Paraguay, with over 8 years of experience.
+  My journey has been a tech-fueled adventure, encompassing everything from Java-based backend work with tools like Spring and Hibernate,
+  to crafting engaging frontend experiences with AngularJS/Angular. My career highlights encompass UI/UX design, robust testing, debugging, and database management.
+  I excel in solo and team projects and thrive on continuous learning, adding Node.js, Express.js, MongoDB, Python,
+  Firebase, and React Native to my skills.
   My insatiable curiosity drives my passion for innovation and creative problem-solving.
   `,
 
@@ -57,7 +57,7 @@ export const info = {
       name: "Facultad Politécnica - Universidad Nacional de Asunción",
       location: "San Lorenzo, Paraguay",
       startDate: "2020",
-      endDate: "Present",
+      endDate: "2024",
       description: [
         "Master in ICT with emphasis in Software Engineering",
       ],
@@ -74,11 +74,39 @@ export const info = {
   socialMedia: {
     twitter: "https://twitter.com/danyrs_",
     github: "https://github.com/danyrojass",
-    email: "danyrojassimon@gmail.com",
+email: "mailto:danyrojassimon@gmail.com",
     linkedin: "https://www.linkedin.com/in/daniel-rojas-a10757135/",
   },
 
   projects: [
+    {
+      title: "Financen Family",
+      isFeatured: true,
+      thumbnail: "/assets/images/financen-family.png",
+      githubUrl: "https://github.com/danyrojass/financen-family",
+      liveUrl: "https://financen-family.vercel.app",
+    },
+    {
+      title: "Scouts YP",
+      isFeatured: true,
+      thumbnail: "/assets/images/scouts-yp.png",
+      githubUrl: "https://github.com/danyrojass/scouts-yp",
+      liveUrl: "https://scouts-yp.vercel.app",
+    },
+    {
+      title: "Gym Soft",
+      isFeatured: true,
+      thumbnail: "/assets/images/gym-soft.png",
+      githubUrl: "https://github.com/danyrojass/gym-soft",
+      liveUrl: "https://gym-soft-kappa.vercel.app",
+    },
+    {
+      title: "Scouts YP - Jota Joti 2026",
+      isFeatured: true,
+      thumbnail: "/assets/images/scouts-yp-jota-joti-2026.png",
+      githubUrl: "https://github.com/danyrojass/scouts-yp-jota-joti-2026",
+      liveUrl: "https://scouts-yp-jota-joti-2026.vercel.app",
+    },
     {
       title: "CRUD y Estadísticas de Productos",
       isFeatured: true,
@@ -99,7 +127,8 @@ export const info = {
       thumbnail: "/assets/images/apuesta-al-clic.png",
       githubUrl: "https://github.com/danyrojass/tormenta-codigo-apuesta-al-clic",
       liveUrl: "https://apuesta-al-clic.vercel.app/",
-    }, {
+    },
+    {
       title: "Agregar Numeración a PDF",
       isFeatured: true,
       thumbnail: "/assets/images/agregar-numeracion.png",

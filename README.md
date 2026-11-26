@@ -1,8 +1,8 @@
-# Portfolio Website - Astro
+# Daniel Rojas - Portfolio
 
-Just change `src/data/info.ts` to get your personal portfolio.
+Personal portfolio website built with [Astro](https://astro.build/).
 
-## portfolio template for Developers!
+Edit `src/data/info.ts` to update personal information, experience, education, and projects.
 
 ![Feature Image](./public/assets/images/astro-portfolio.png)
 
@@ -29,8 +29,8 @@ Inside of your Astro project, you'll see the following folders and files:
 │   |   |── Layout.astro
 │   |   └── ...
 │   ├── pages/
-│   |   ├── peojects.astro
-│   |   ├── index.astro
+│   │   ├── projects.astro
+│   │   ├── index.astro
 │   ├── styles/
 │   |   |── custom-styles.css
 │   |   |── fonts.css
